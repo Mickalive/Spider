@@ -1,10 +1,10 @@
 {
   "status": "failure",
-  "model": "opencode/nemotron-3.5-lightning-free",
-  "attempt": 1,
-  "exit_code": 1,
-  "category": "substantive",
-  "github_run_id": "46300735785",
+  "model": "opencode/step-5-preview-free",
+  "attempt": 7,
+  "exit_code": 75,
+  "category": "transient-pool-exhausted",
+  "github_run_id": "46413609025",
   "github_run_attempt": "1",
-  "recorded_at": "2026-11-29T19:26:42.027628+00:00"
+  "recorded_at": "2026-11-30T12:10:32.210367+00:00"
 }
