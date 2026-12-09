@@ -4,7 +4,7 @@
   "attempt": 7,
   "exit_code": 75,
   "category": "transient-pool-exhausted",
-  "github_run_id": "47560279877",
+  "github_run_id": "48407804581",
   "github_run_attempt": "1",
-  "recorded_at": "2026-12-05T19:56:02.332006+00:00"
+  "recorded_at": "2026-12-09T21:42:09.123464+00:00"
 }
